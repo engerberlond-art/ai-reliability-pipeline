@@ -1,0 +1,12 @@
+{
+  "min_words": 15,
+  "max_words": 400,
+  "require_json": true,
+  "required_keys": ["status", "result"],
+  "forbidden_phrases": [
+    "i don't know",
+    "as an ai",
+    "maybe",
+    "not sure"
+  ]
+}
