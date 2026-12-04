@@ -1,4 +1,4 @@
- # AI Reliability Pipeline
+# AI Reliability Pipeline
 
 A Python pipeline designed to improve the reliability of LLM outputs through automated rule-based auditing, self-correction retry loops, and SQLite execution logging.
 
@@ -24,3 +24,12 @@ ai-reliability-pipeline/
 │   └── test_pipeline.py
 ├── .gitignore
 └── README.md
+```
+
+## Running the Test
+
+Run the pipeline test from the repository root:
+
+```bash
+python -m tests.test_pipeline
+```
